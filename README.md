@@ -1,4 +1,4 @@
-# Machine Learning — Assignment 1
+# Machine Learning — Project 1
 
 This repository contains the analytical report and Python implementations for **Machine Learning Homework 1**, covering Bayesian decision theory, Maximum Likelihood Estimation (MLE), Naive Bayes spam filtering, and RGB-based sky image classification.
 
